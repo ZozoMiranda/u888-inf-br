@@ -1,0 +1,30 @@
+html, body {
+  overflow: hidden !important;
+  height: 100% !important;
+}
+.ovl {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(8,12,24,.72);
+  touch-action: none;
+}
+.ovl-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+.ovl img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+.ovl-x {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  color: #fff;
+  font-size: 22px;
+}
